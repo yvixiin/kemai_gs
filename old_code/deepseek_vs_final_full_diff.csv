@@ -1,0 +1,71 @@
+﻿diff_details,barcode,product_name,ai_model,brand,sub_brand,category,flavor,extra_flavor,process,attribute,extra_attribute,package,spec,capacity,origin,grade,scene,quantity,unit,rank_score,rank_comment,agg_rank,agg_score,conflict_status
+attribute,6911097150278,义丰祥鲜胚玉米油5L,Pro/deepseek-ai/DeepSeek-V3,义丰祥,,玉米油,,,,鲜胚,,,5L,,,,,,,,Raw Generation,,,-
+attribute,6911097150278,义丰祥鲜胚玉米油5L,FINAL_CHAIRMAN,义丰祥,,玉米油,,,,,,,5L,,,,,,,N/A,Chairman Resolution,,,Resolved
+sub_brand,6926136780026,长寿花金银花玉米油10L,Pro/deepseek-ai/DeepSeek-V3,长寿花,,玉米油,,,,,,,10L,,,,,,,,Raw Generation,,,-
+sub_brand,6926136780026,长寿花金银花玉米油10L,FINAL_CHAIRMAN,长寿花,金银花,玉米油,,,,,,,10L,,,,,,,N/A,Chairman Resolution,,,Resolved
+brand; sub_brand; category; spec,6926937400017,盘中餐花生原香食用植物调和油5L,Pro/deepseek-ai/DeepSeek-V3,,,,,,,,,,,,,,,,,,Raw Generation,,,-
+brand; sub_brand; category; spec,6926937400017,盘中餐花生原香食用植物调和油5L,FINAL_CHAIRMAN,盘中餐,花生原香,食用植物调和油,,,,,,,5L,,,,,,,N/A,Chairman Resolution,,,Resolved
+sub_brand; category; flavor,6931162188074,家庆胡麻原香食用植物调和油5L,Pro/deepseek-ai/DeepSeek-V3,家庆,,胡麻原香食用植物调和油,,,,,,,5L,,,,,,,,Raw Generation,,,-
+sub_brand; category; flavor,6931162188074,家庆胡麻原香食用植物调和油5L,FINAL_CHAIRMAN,家庆,胡麻,食用植物调和油,原香,,,,,,5L,,,,,,,N/A,Chairman Resolution,,,Resolved
+category,6932741905792,金花笙非转基因玉米胚牙油5L,Pro/deepseek-ai/DeepSeek-V3,金花笙,,玉米胚牙油,,,,非转基因,,,5L,,,,,,,,Raw Generation,,,-
+category,6932741905792,金花笙非转基因玉米胚牙油5L,FINAL_CHAIRMAN,金花笙,,玉米胚芽油,,,,非转基因,,,5L,,,,,,,N/A,Chairman Resolution,,,Resolved
+sub_brand,6933664901090,长安花高原小粒菜籽油浓香风味5L,Pro/deepseek-ai/DeepSeek-V3,长安花,,菜籽油,浓香,,,,,,5L,,,,,,,,Raw Generation,,,-
+sub_brand,6933664901090,长安花高原小粒菜籽油浓香风味5L,FINAL_CHAIRMAN,长安花,高原小粒,菜籽油,浓香,,,,,,5L,,,,,,,N/A,Chairman Resolution,,,Resolved
+attribute,6933817100066,得乐康纯正米糠油5L,Pro/deepseek-ai/DeepSeek-V3,得乐康,,米糠油,,,,纯正,,,5L,,,,,,,,Raw Generation,,,-
+attribute,6933817100066,得乐康纯正米糠油5L,FINAL_CHAIRMAN,得乐康,,米糠油,,,,,,,5L,,,,,,,N/A,Chairman Resolution,,,Resolved
+flavor,6933848787243,道道全菜籽油本香5L,Pro/deepseek-ai/DeepSeek-V3,道道全,,菜籽油,本香,,,,,,5L,,,,,,,,Raw Generation,,,-
+flavor,6933848787243,道道全菜籽油本香5L,FINAL_CHAIRMAN,道道全,,菜籽油,,,,,,,5L,,,,,,,N/A,Chairman Resolution,,,Resolved
+brand; category; attribute; spec,6934596600792,天下粮仓非转基因玉米油10L,Pro/deepseek-ai/DeepSeek-V3,,,,,,,,,,,,,,,,,,Raw Generation,,,-
+brand; category; attribute; spec,6934596600792,天下粮仓非转基因玉米油10L,FINAL_CHAIRMAN,天下粮仓,,玉米油,,,,非转基因,,,10L,,,,,,,N/A,Chairman Resolution,,,Resolved
+attribute,6936602410852,昊裕纯胡麻油5L,Pro/deepseek-ai/DeepSeek-V3,昊裕,,胡麻油,,,,纯,,,5L,,,,,,,,Raw Generation,,,-
+attribute,6936602410852,昊裕纯胡麻油5L,FINAL_CHAIRMAN,昊裕,,胡麻油,,,,,,,5L,,,,,,,N/A,Chairman Resolution,,,Resolved
+sub_brand,6945001591321,奥星植物笛醇玉米油5L,Pro/deepseek-ai/DeepSeek-V3,奥星,,玉米油,,,,,,,5L,,,,,,,,Raw Generation,,,-
+sub_brand,6945001591321,奥星植物笛醇玉米油5L,FINAL_CHAIRMAN,奥星,植物笛醇,玉米油,,,,,,,5L,,,,,,,N/A,Chairman Resolution,,,Resolved
+flavor,6946920711258,天下五谷非转基因大豆油浓香型5L,Pro/deepseek-ai/DeepSeek-V3,天下五谷,,大豆油,浓香,,,非转基因,,,5L,,,,,,,,Raw Generation,,,-
+flavor,6946920711258,天下五谷非转基因大豆油浓香型5L,FINAL_CHAIRMAN,天下五谷,,大豆油,浓香型,,,非转基因,,,5L,,,,,,,N/A,Chairman Resolution,,,Resolved
+brand,6948195801405,元宝牌大豆油5L,Pro/deepseek-ai/DeepSeek-V3,元宝,,大豆油,,,,,,,5L,,,,,,,,Raw Generation,,,-
+brand,6948195801405,元宝牌大豆油5L,FINAL_CHAIRMAN,元宝牌,,大豆油,,,,,,,5L,,,,,,,N/A,Chairman Resolution,,,Resolved
+brand,6948195802570,鲤鱼牌纯香菜籽油5L,Pro/deepseek-ai/DeepSeek-V3,鲤鱼,,菜籽油,纯香,,,,,,5L,,,,,,,,Raw Generation,,,-
+brand,6948195802570,鲤鱼牌纯香菜籽油5L,FINAL_CHAIRMAN,鲤鱼牌,,菜籽油,纯香,,,,,,5L,,,,,,,N/A,Chairman Resolution,,,Resolved
+attribute,6948195802655,欧丽薇兰纯正橄榄油750ml,Pro/deepseek-ai/DeepSeek-V3,欧丽薇兰,,橄榄油,,,,纯正,,,750ml,,,,,,,,Raw Generation,,,-
+attribute,6948195802655,欧丽薇兰纯正橄榄油750ml,FINAL_CHAIRMAN,欧丽薇兰,,橄榄油,,,,,,,750ml,,,,,,,N/A,Chairman Resolution,,,Resolved
+brand,6948195825180,元宝牌大豆油20L,Pro/deepseek-ai/DeepSeek-V3,元宝,,大豆油,,,,,,,20L,,,,,,,,Raw Generation,,,-
+brand,6948195825180,元宝牌大豆油20L,FINAL_CHAIRMAN,元宝牌,,大豆油,,,,,,,20L,,,,,,,N/A,Chairman Resolution,,,Resolved
+sub_brand,6951011803040,海北花高原纯香压榨菜籽油5L,Pro/deepseek-ai/DeepSeek-V3,海北花,,菜籽油,纯香,,压榨,,,,5L,,,,,,,,Raw Generation,,,-
+sub_brand,6951011803040,海北花高原纯香压榨菜籽油5L,FINAL_CHAIRMAN,海北花,高原,菜籽油,纯香,,压榨,,,,5L,,,,,,,N/A,Chairman Resolution,,,Resolved
+sub_brand,6971417740176,坊纯香菜籽油5L,Pro/deepseek-ai/DeepSeek-V3,坊,,香菜籽油,,,,,,,5L,,,,,,,,Raw Generation,,,-
+sub_brand,6971417740176,坊纯香菜籽油5L,FINAL_CHAIRMAN,坊,纯香,香菜籽油,,,,,,,5L,,,,,,,N/A,Chairman Resolution,,,Resolved
+brand; category; spec,6973823710521,小霸王100%古法压榨花生油5L,Pro/deepseek-ai/DeepSeek-V3,,,,,,,,,,,,,,,,,,Raw Generation,,,-
+brand; category; spec,6973823710521,小霸王100%古法压榨花生油5L,FINAL_CHAIRMAN,小霸王,,花生油,,,,,,,5L,,,,,,,N/A,Chairman Resolution,,,Resolved
+sub_brand,6942216250074,蒙优纯葵花籽油5L,Pro/deepseek-ai/DeepSeek-V3,蒙优,,葵花籽油,,,,,,,5L,,,,,,,,Raw Generation,,,-
+sub_brand,6942216250074,蒙优纯葵花籽油5L,FINAL_CHAIRMAN,蒙优,纯葵花籽油,葵花籽油,,,,,,,5L,,,,,,,N/A,Chairman Resolution,,,Resolved
+sub_brand,6976368059766,农家院黑土地浓香大豆油5L,Pro/deepseek-ai/DeepSeek-V3,农家院,,大豆油,浓香,,,,,,5L,,,,,,,,Raw Generation,,,-
+sub_brand,6976368059766,农家院黑土地浓香大豆油5L,FINAL_CHAIRMAN,农家院,黑土地,大豆油,浓香,,,,,,5L,,,,,,,N/A,Chairman Resolution,,,Resolved
+sub_brand; category,6941287802731,山润山茶籽香食用植物调和油6.08L,Pro/deepseek-ai/DeepSeek-V3,山润,,山茶籽香食用植物调和油,,,,,,,6.08L,,,,,,,,Raw Generation,,,-
+sub_brand; category,6941287802731,山润山茶籽香食用植物调和油6.08L,FINAL_CHAIRMAN,山润,山茶籽香,食用植物调和油,,,,,,,6.08L,,,,,,,N/A,Chairman Resolution,,,Resolved
+sub_brand,6976629460003,顺田湾浓香开阳菜油5L,Pro/deepseek-ai/DeepSeek-V3,顺田湾,,菜油,浓香,,,,,,5L,,,,,,,,Raw Generation,,,-
+sub_brand,6976629460003,顺田湾浓香开阳菜油5L,FINAL_CHAIRMAN,顺田湾,开阳,菜油,浓香,,,,,,5L,,,,,,,N/A,Chairman Resolution,,,Resolved
+flavor,6948195882435,金龙鱼零反式脂肪压榨原香玉米胚芽油5L,Pro/deepseek-ai/DeepSeek-V3,金龙鱼,,玉米胚芽油,原香,,压榨,零反式脂肪,,,5L,,,,,,,,Raw Generation,,,-
+flavor,6948195882435,金龙鱼零反式脂肪压榨原香玉米胚芽油5L,FINAL_CHAIRMAN,金龙鱼,,玉米胚芽油,,,压榨,零反式脂肪,,,5L,,,,,,,N/A,Chairman Resolution,,,Resolved
+extra_attribute,6920448202962,金浩零添加黄金鲜榨菜籽油5L,Pro/deepseek-ai/DeepSeek-V3,金浩,,菜籽油,,,鲜榨,零添加,黄金,,5L,,,,,,,,Raw Generation,,,-
+extra_attribute,6920448202962,金浩零添加黄金鲜榨菜籽油5L,FINAL_CHAIRMAN,金浩,,菜籽油,,,鲜榨,零添加,,,5L,,,,,,,N/A,Chairman Resolution,,,Resolved
+category,6948195810896,金龙鱼茶籽清香食用调和油5L,Pro/deepseek-ai/DeepSeek-V3,金龙鱼,,茶籽清香食用调和油,清香,,,,,,5L,,,,,,,,Raw Generation,,,-
+category,6948195810896,金龙鱼茶籽清香食用调和油5L,FINAL_CHAIRMAN,金龙鱼,,食用调和油,清香,,,,,,5L,,,,,,,N/A,Chairman Resolution,,,Resolved
+flavor,6970302240760,黑土地纯香大豆油5L,Pro/deepseek-ai/DeepSeek-V3,黑土地,,大豆油,纯香,,,,,,5L,,,,,,,,Raw Generation,,,-
+flavor,6970302240760,黑土地纯香大豆油5L,FINAL_CHAIRMAN,黑土地,,大豆油,,,,,,,5L,,,,,,,N/A,Chairman Resolution,,,Resolved
+flavor,6941499134675,福临门非转基因纯香大豆油5.45L/桶,Pro/deepseek-ai/DeepSeek-V3,福临门,,大豆油,纯香,,,非转基因,,桶,5.45L,,,,,,,,Raw Generation,,,-
+flavor,6941499134675,福临门非转基因纯香大豆油5.45L/桶,FINAL_CHAIRMAN,福临门,,大豆油,,,,非转基因,,桶,5.45L,,,,,,,N/A,Chairman Resolution,,,Resolved
+flavor,6971114922349,鲁花地道菜籽油5L,Pro/deepseek-ai/DeepSeek-V3,鲁花,,菜籽油,地道,,,,,,5L,,,,,,,,Raw Generation,,,-
+flavor,6971114922349,鲁花地道菜籽油5L,FINAL_CHAIRMAN,鲁花,,菜籽油,,,,,,,5L,,,,,,,N/A,Chairman Resolution,,,Resolved
+brand,6975559640325,悦生合一级压榨菜籽油5L,Pro/deepseek-ai/DeepSeek-V3,悦生,,菜籽油,,,压榨,,,,5L,,,一级,,,,,Raw Generation,,,-
+brand,6975559640325,悦生合一级压榨菜籽油5L,FINAL_CHAIRMAN,悦生合,,菜籽油,,,压榨,,,,5L,,,一级,,,,N/A,Chairman Resolution,,,Resolved
+flavor,6943798501882,林香园四川农家香菜籽油5L,Pro/deepseek-ai/DeepSeek-V3,林香园,,菜籽油,农家香,,,,,,5L,,四川,,,,,,Raw Generation,,,-
+flavor,6943798501882,林香园四川农家香菜籽油5L,FINAL_CHAIRMAN,林香园,,菜籽油,,,,,,,5L,,四川,,,,,N/A,Chairman Resolution,,,Resolved
+brand; sub_brand,6972529109325,DL零反式脂肪葵花籽油胖东来1.8L,Pro/deepseek-ai/DeepSeek-V3,DL,,葵花籽油,,,,零反式脂肪,,,1.8L,,,,,,,,Raw Generation,,,-
+brand; sub_brand,6972529109325,DL零反式脂肪葵花籽油胖东来1.8L,FINAL_CHAIRMAN,胖东来,DL,葵花籽油,,,,零反式脂肪,,,1.8L,,,,,,,N/A,Chairman Resolution,,,Resolved
+sub_brand,6931024402911,穗凡小榨压榨一级花生油5L,Pro/deepseek-ai/DeepSeek-V3,穗凡,,花生油,,,压榨,,,,5L,,,一级,,,,,Raw Generation,,,-
+sub_brand,6931024402911,穗凡小榨压榨一级花生油5L,FINAL_CHAIRMAN,穗凡,小榨,花生油,,,压榨,,,,5L,,,一级,,,,N/A,Chairman Resolution,,,Resolved
+process,6948195892182,金龙鱼精炼一级大豆油1.8L,Pro/deepseek-ai/DeepSeek-V3,金龙鱼,,大豆油,,,精炼,,,,1.8L,,,一级,,,,,Raw Generation,,,-
+process,6948195892182,金龙鱼精炼一级大豆油1.8L,FINAL_CHAIRMAN,金龙鱼,,大豆油,,,,,,,1.8L,,,一级,,,,N/A,Chairman Resolution,,,Resolved
+process,6948195892151,金龙鱼精炼一级大豆油5L,Pro/deepseek-ai/DeepSeek-V3,金龙鱼,,大豆油,,,精炼,,,,5L,,,一级,,,,,Raw Generation,,,-
+process,6948195892151,金龙鱼精炼一级大豆油5L,FINAL_CHAIRMAN,金龙鱼,,大豆油,,,,,,,5L,,,一级,,,,N/A,Chairman Resolution,,,Resolved
